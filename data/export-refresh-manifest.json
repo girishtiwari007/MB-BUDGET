@@ -1,81 +1,81 @@
 {
-  "refreshedAt": "2026-11-30T11:32:24",
-  "runStartedAt": "2026-11-30T11:32:20",
-  "trigger": "current-year-gui-sync",
+  "refreshedAt": "2026-12-01T12:44:13",
+  "runStartedAt": "2026-12-01T12:44:08",
+  "trigger": "fr-sync",
   "status": "success",
   "missing": [],
   "files": [
     {
       "path": "exports/Current_Previous_Year_PU_Demand_Analysis.xlsx",
       "exists": true,
-      "size": 24810,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "size": 24814,
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/Current_Previous_Year_PU_Demand_Analysis.pdf",
       "exists": true,
       "size": 163490,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/SMH_PU_Department_Wise_Matrix_Report.pdf",
       "exists": true,
       "size": 364092,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/FR_Budget_Status.xlsx",
       "exists": true,
-      "size": 11273,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "size": 11269,
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/FR_Budget_Status.pdf",
       "exists": true,
-      "size": 44733,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "size": 44731,
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/Moradabad_Division_Current_Year_Budget_Analysis.pptx",
       "exists": true,
-      "size": 92601,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "size": 92600,
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/Moradabad_Division_DRM_Budget_FR_Analysis.xlsx",
       "exists": true,
-      "size": 16132,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "size": 16133,
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/Moradabad_Division_DRM_Budget_FR_Analysis.pptx",
       "exists": true,
-      "size": 70197,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "size": 70177,
+      "modifiedAt": "2026-12-01T12:44:11"
     },
     {
       "path": "exports/Moradabad_Division_DRM_Budget_FR_Analysis_H_Till_Actual_Month.pptx",
       "exists": true,
-      "size": 70163,
-      "modifiedAt": "2026-11-30T11:32:22"
+      "size": 70143,
+      "modifiedAt": "2026-12-01T12:44:12"
     },
     {
       "path": "exports/Moradabad_Division_DRM_Budget_FR_Analysis_H_Full_FY_2025_26_Actual.pptx",
       "exists": true,
-      "size": 70197,
-      "modifiedAt": "2026-11-30T11:32:23"
+      "size": 70177,
+      "modifiedAt": "2026-12-01T12:44:12"
     },
     {
       "path": "exports/Moradabad_Division_DRM_PPT_With_Yearly_Comparison.pptx",
       "exists": true,
-      "size": 405608,
-      "modifiedAt": "2026-11-30T11:32:23"
+      "size": 405624,
+      "modifiedAt": "2026-12-01T12:44:12"
     }
   ],
   "generator": "scripts/generate_drm_exports.py",
   "output": "Generated exports/Current_Previous_Year_PU_Demand_Analysis.xlsx\nGenerated exports/Current_Previous_Year_PU_Demand_Analysis.pdf\nGenerated exports/FR_Budget_Status.xlsx\nGenerated exports/FR_Budget_Status.pdf\nGenerated exports/SMH_PU_Department_Wise_Matrix_Report.pdf\nGenerated exports/Moradabad_Division_DRM_Budget_FR_Analysis.xlsx\nGenerated exports/Moradabad_Division_Current_Year_Budget_Analysis.pptx\nGenerated exports/Moradabad_Division_DRM_Budget_FR_Analysis.pptx\nGenerated exports/Moradabad_Division_DRM_Budget_FR_Analysis_H_Till_Actual_Month.pptx\nGenerated exports/Moradabad_Division_DRM_Budget_FR_Analysis_H_Full_FY_2025_26_Actual.pptx\nGenerated exports/Moradabad_Division_DRM_PPT_With_Yearly_Comparison.pptx",
   "cacheRefresh": {
-    "token": "20261130113224",
+    "token": "20261201124413",
     "files": [
       "index.html",
       "pages/admin.html",
@@ -91,7 +91,7 @@
   },
   "smokeTest": {
     "status": "success",
-    "checkedAt": "2026-11-30T11:32:24",
+    "checkedAt": "2026-12-01T12:44:13",
     "checkedExports": 11,
     "checkedPages": 10,
     "checkedViewExportPages": 7,

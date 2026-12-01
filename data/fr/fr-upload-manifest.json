@@ -1,22 +1,22 @@
 {
-  "uploadedAt": "2026-11-20T16:13:55",
-  "dataAsOn": "2026-11-20",
+  "uploadedAt": "2026-12-01T12:44:08",
+  "dataAsOn": "2026-12-01",
   "activeFile": "data/fr/FR_Budget_Status.xlsx",
-  "originalName": "FR 20.11.2026.xlsx",
+  "originalName": "FR 01.12.2026.xlsx",
   "dataUnit": "Figures in '000 (thousands)",
   "unitValidation": "FR workbook declares figures in '000/thousand before portal refresh.",
-  "backup": "20261120-161355",
+  "backup": "20261201-124408",
   "backups": [
+    {
+      "name": "20261201-124408",
+      "files": [
+        "data/fr/backups/20261201-124408/FR_Budget_Status.xlsx"
+      ]
+    },
     {
       "name": "20261120-161355",
       "files": [
         "data/fr/backups/20261120-161355/FR_Budget_Status.xlsx"
-      ]
-    },
-    {
-      "name": "20261105-130453",
-      "files": [
-        "data/fr/backups/20261105-130453/FR_Budget_Status.xlsx"
       ]
     }
   ]
